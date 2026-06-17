@@ -48,11 +48,41 @@ booking-api/
 
 ---
 
+## Setup
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/Nahedg/booking-api.git
+cd booking-api
+```
+
+### 2. Create and activate virtual environment
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+### 3. Install dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Start the API
+```bash
+uvicorn app.main:app --reload
+```
+
+### 5. Open in browser
+- API: `http://localhost:8000`
+- Swagger UI: `http://localhost:8000/docs`
+
+---
+
 ## Status
 
 🚧 **In development**
 
-- [ ] Project structure & FastAPI setup
+- [x] Project structure & FastAPI setup (`app/main.py`, `requirements.txt`, Swagger UI at `/docs`)
 - [ ] Database models (User, Room, Booking)
 - [ ] API endpoints (CRUD)
 - [ ] JWT Authentication
